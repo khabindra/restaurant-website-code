@@ -39,3 +39,23 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# डिपार्टमेन्ट र बिल्ड फोल्डरहरू
+node_modules/
+.next/
+out/
+build/
+
+# वातावरणीय फाइलहरू (गोप्य कुराहरू)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# लग फाइलहरू र अन्य
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+
